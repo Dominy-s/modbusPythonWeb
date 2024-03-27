@@ -8,12 +8,12 @@ import requests
 
 import time
 
-clp41 = ModbusClient(host="192.168.10.41", port=502, unit_id=1, auto_open=True)
+clp41 = ModbusClient(host="192.168.10.11", port=502, unit_id=1, auto_open=True)
 
 #status = []
 
 while True:
-    res = requests.get('https://gitintechgooglesitesrender.onrender.com')
+    res = requests.get('https://26b5f283-3ef9-4829-878e-79c3cb2476be-00-213h1cjmc826y.picard.replit.dev/3000')
     response = res.json()
     print(response)
 
